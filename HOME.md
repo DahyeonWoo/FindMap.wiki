@@ -1,5 +1,5 @@
 # FINDMAP: 웹서핑에 지친 사람들에게: 파인드맵으로 웹서핑의 지도를 그려보세요
-## BASE URL👉 
+## BASE URL👉 http://3.36.176.1:3000
 
 ## User
 * [회원가입](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
