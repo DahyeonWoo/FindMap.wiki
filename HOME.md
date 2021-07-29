@@ -10,12 +10,12 @@
 * [로그아웃](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
 * [탈퇴](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%ED%83%88%ED%87%B4)
 * [유저 정보 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
-* [유저 정보 수정 (전체)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(all))
-* [유저 정보 수정 (이름)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(%EC%9D%B4%EB%A6%84))
-* [유저 정보 수정 (닉네임)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(%EB%8B%89%EB%84%A4%EC%9E%84))
-* [유저 정보 수정 (프로필사진)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(%ED%94%84%EB%A1%9C%ED%95%84-%EC%82%AC%EC%A7%84))
-* [유저 정보 수정 (생일)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(%EC%83%9D%EC%9D%BC))
-* [유저 정보 수정 (성별)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(%EC%84%B1%EB%B3%84))
+* [유저 정보 전체 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A0%84%EC%B2%B4-%EC%88%98%EC%A0%95)
+* [유저 이름 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%9D%B4%EB%A6%84-%EC%88%98%EC%A0%95)
+* [유저 닉네임 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EB%8B%89%EB%84%A4%EC%9E%84-%EC%88%98%EC%A0%95)
+* [유저 프로필 사진 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84-%EC%82%AC%EC%A7%84-%EC%88%98%EC%A0%95)
+* [유저 생일 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%83%9D%EC%9D%BC-%EC%88%98%EC%A0%95)
+* [유저 성별 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%84%B1%EB%B3%84-%EC%88%98%EC%A0%95)
 
 ## Scrap
 * [스크랩 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A0%80%EC%9E%A5)
