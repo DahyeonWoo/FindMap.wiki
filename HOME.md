@@ -6,8 +6,8 @@
 * [이메일 간편 회원가입](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
 * [이메일 로그인](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [이메일 인증]
-* [이메일 검증]
-* [로그아웃]
+* [이메일 검증](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%9D%B4%EB%A9%94%EC%9D%BC-%EA%B2%80%EC%A6%9D)
+* [로그아웃](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
 * [탈퇴](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%ED%83%88%ED%87%B4)
 * [유저 정보 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 * [유저 정보 수정 (전체)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(all))
@@ -18,14 +18,14 @@
 * [유저 정보 수정 (성별)](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95-(%EC%84%B1%EB%B3%84))
 
 ## Scrap
-* [스크랩 저장]
-* [스크랩 전체 조회]
-* [스크랩 폴더별 조회]
-* [스크랩 카테고리별 조회]
-* [스크랩 날짜별 조회]
-* [스크랩 상세 조회]
-* [스크랩 제목 수정]
-* [스크랩 줄거리 수정]
-* [스크랩 코멘트 수정]
-* [스크랩 폴더 수정]
-* [스크랩 삭제]
+* [스크랩 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A0%80%EC%9E%A5)
+* [스크랩 전체 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
+* [스크랩 폴더별 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%ED%8F%B4%EB%8D%94%EB%B3%84-%EC%A1%B0%ED%9A%8C)
+* [스크랩 카테고리별 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%A1%B0%ED%9A%8C)
+* [스크랩 날짜별 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EB%82%A0%EC%A7%9C%EB%B3%84-%EC%A1%B0%ED%9A%8C)
+* [스크랩 상세 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+* [스크랩 제목 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A0%9C%EB%AA%A9-%EC%88%98%EC%A0%95)
+* [스크랩 줄거리 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A4%84%EA%B1%B0%EB%A6%AC-%EC%88%98%EC%A0%95)
+* [스크랩 코멘트 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%88%98%EC%A0%95)
+* [스크랩 폴더 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%ED%8F%B4%EB%8D%94-%EC%88%98%EC%A0%95)
+* [스크랩 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%82%AD%EC%A0%9C)
