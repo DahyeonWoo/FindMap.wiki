@@ -16,6 +16,9 @@
 * [유저 프로필 사진 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%ED%94%84%EB%A1%9C%ED%95%84-%EC%82%AC%EC%A7%84-%EC%88%98%EC%A0%95)
 * [유저 생일 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%83%9D%EC%9D%BC-%EC%88%98%EC%A0%95)
 * [유저 성별 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%9C%A0%EC%A0%80-%EC%84%B1%EB%B3%84-%EC%88%98%EC%A0%95)
+* [관심 카테고리 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [관심 카테고리 등록/취소](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [유저 프로필 소개 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 
 ## Scrap
 * [스크랩 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A0%80%EC%9E%A5)
