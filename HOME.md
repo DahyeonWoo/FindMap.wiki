@@ -27,8 +27,44 @@
 * [스크랩 카테고리별 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84-%EC%A1%B0%ED%9A%8C)
 * [스크랩 날짜별 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EB%82%A0%EC%A7%9C%EB%B3%84-%EC%A1%B0%ED%9A%8C)
 * [스크랩 상세 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%83%81%EC%84%B8-%EC%A1%B0%ED%9A%8C)
+* [스크랩 선택 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 * [스크랩 제목 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A0%9C%EB%AA%A9-%EC%88%98%EC%A0%95)
 * [스크랩 줄거리 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%A4%84%EA%B1%B0%EB%A6%AC-%EC%88%98%EC%A0%95)
 * [스크랩 코멘트 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%BD%94%EB%A9%98%ED%8A%B8-%EC%88%98%EC%A0%95)
 * [스크랩 폴더 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%ED%8F%B4%EB%8D%94-%EC%88%98%EC%A0%95)
+* [스크랩 피드 올리기](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [스크랩 피드 내리기](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 * [스크랩 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%82%AD%EC%A0%9C)
+
+## Folder
+* [폴더 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [폴더 전체 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [폴더 상세 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [폴더 제목 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [빈 폴더 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [폴더 삭제 + 스크랩 일괄 이동](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [폴더 삭제 + 스크랩 일괄 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+
+## Follow
+* [팔로우 등록/취소](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [팔로우 목록 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [팔로잉 목록 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+
+## Feed
+* [피드 저장 등록/취소](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [피드 하트 등록/취소](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [피드 방문 등록](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [피드 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [피드 프로필 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [추천 피드 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [팔로잉 피드 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+
+## Search
+* [인터넷 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [피드 게시글 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [유저 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [검색 기록 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [검색 기록 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [실시간 검색어 생성](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [실시간 검색어 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [추천 검색어 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
