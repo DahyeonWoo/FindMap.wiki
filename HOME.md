@@ -60,7 +60,7 @@
 * [팔로잉 피드 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 
 ## Search
-* [인터넷 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [일반 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 * [피드 게시글 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 * [유저 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 * [검색 기록 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
