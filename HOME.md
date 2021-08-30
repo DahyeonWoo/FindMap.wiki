@@ -37,7 +37,7 @@
 * [스크랩 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%EC%8A%A4%ED%81%AC%EB%9E%A9-%EC%82%AD%EC%A0%9C)
 
 ## Folder
-* [폴더 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
+* [폴더 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/폴더-저장)
 * [폴더 전체 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/%ED%8F%B4%EB%8D%94-%EC%A0%84%EC%B2%B4-%EC%A1%B0%ED%9A%8C)
 * [폴더 상세 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
 * [폴더 제목 수정](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/)
