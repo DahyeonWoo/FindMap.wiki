@@ -60,11 +60,21 @@
 * [팔로잉 피드 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/팔로잉-피드-조회)
 
 ## Search
-* [일반 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/일반-검색)
+* [검색어, 검색기록 저장](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/일반-검색)
 * [피드 게시글 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/피드-게시글-검색)
 * [유저 검색](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/유저-검색)
 * [검색 기록 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/검색-기록-조회)
 * [검색 기록 삭제](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/검색-기록-삭제)
 * [실시간 검색어 생성](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/실시간-검색어-생성)
 * [실시간 검색어 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/실시간-검색어-조회)
-* [추천 검색어 조회](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/추천-검색어-조회)
+
+## Recommendation
+* [추천 피드]
+* [추천 검색어](https://lab.hanium.or.kr/21_HF144/21_hf144/wikis/추천-검색어-조회)
+* [연관 검색어]
+* [검색 결과 취향 정렬]
+* [검색어 categorize]
+
+## Data
+* [공유 기능]
+* [실시간 크롤링]
