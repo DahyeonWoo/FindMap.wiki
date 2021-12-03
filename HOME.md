@@ -17,7 +17,7 @@
 * [유저 생일 수정](https://github.com/defwdahyun0/FindMap/wiki/유저-생일-수정)
 * [유저 성별 수정](https://github.com/defwdahyun0/FindMap/wiki/유저-성별-수정)
 * [관심 카테고리 조회](https://github.com/defwdahyun0/FindMap/wiki/관심-카테고리-조회)
-* [관심 카테고리 등록/취소](https://github.com/defwdahyun0/FindMap/wiki/관심-카테고리-등록/취소)
+* [관심 카테고리 수정](https://github.com/defwdahyun0/FindMap/wiki/관심-카테고리-수정)
 * [유저 프로필 소개 수정](https://github.com/defwdahyun0/FindMap/wiki/유저-프로필-소개-수정)
 
 ## Scrap
