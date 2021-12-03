@@ -51,8 +51,8 @@
 * [팔로잉 목록 조회](https://github.com/defwdahyun0/FindMap/wiki/팔로잉-목록-조회)
 
 ## Feed
-* [피드 저장 등록/취소](https://github.com/defwdahyun0/FindMap/wiki/피드-저장-등록/취소)
-* [피드 하트 등록/취소](https://github.com/defwdahyun0/FindMap/wiki/피드-하트-등록/취소)
+* [피드 저장 등록/취소](https://github.com/defwdahyun0/FindMap/wiki/피드-저장-등록+취소)
+* [피드 하트 등록/취소](https://github.com/defwdahyun0/FindMap/wiki/피드-하트-등록+취소)
 * [피드 방문 등록](https://github.com/defwdahyun0/FindMap/wiki/피드-방문-등록)
 * [피드 조회](https://github.com/defwdahyun0/FindMap/wiki/피드-조회)
 * [피드 프로필 조회](https://github.com/defwdahyun0/FindMap/wiki/피드-프로필-조회)
