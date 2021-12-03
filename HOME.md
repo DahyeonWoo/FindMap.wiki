@@ -60,7 +60,7 @@
 * [팔로잉 피드 조회](https://github.com/defwdahyun0/FindMap/wiki/팔로잉-피드-조회)
 
 ## Search
-* [검색어, 검색기록 저장](https://github.com/defwdahyun0/FindMap/wiki/일반-검색)
+* [검색어, 검색기록 저장](https://github.com/defwdahyun0/FindMap/wiki/검색어+검색기록-저장)
 * [피드 게시글 검색](https://github.com/defwdahyun0/FindMap/wiki/피드-게시글-검색)
 * [유저 검색](https://github.com/defwdahyun0/FindMap/wiki/유저-검색)
 * [검색 기록 조회](https://github.com/defwdahyun0/FindMap/wiki/검색-기록-조회)
