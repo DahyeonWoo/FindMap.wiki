@@ -72,7 +72,7 @@
 * [추천 피드 조회](https://github.com/defwdahyun0/FindMap/wiki/추천-피드-조회)
 * [추천 검색어 조회](https://github.com/defwdahyun0/FindMap/wiki/추천-검색어-조회)
 * [연관 검색어 조회](https://github.com/defwdahyun0/FindMap/wiki/연관-검색어-조회)
-* [검색 결과 취향 정렬 조회](https://github.com/defwdahyun0/FindMap/wiki/검색-결과-취향-정렬-조회)
+* [검색 취향 정렬 결과](https://github.com/defwdahyun0/FindMap/wiki/검색-취향-정렬-결과)
 * [검색어 categorize](https://github.com/defwdahyun0/FindMap/wiki/검색어-categorize)
 
 ## Data
