@@ -1,6 +1,6 @@
-# 검색 취향 정렬 결과
+# 검색어 categorize
 ```bash
-GET /recommend/search?keyword=
+GET /recommend/categorize-word?keyword=
 ```
 
 ## Request
